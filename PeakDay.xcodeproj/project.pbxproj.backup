@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001000000001 /* PeakDayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000001 /* PeakDayApp.swift */; };
+		001000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000002 /* ContentView.swift */; };
+		001000000003 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000003 /* Enums.swift */; };
+		001000000004 /* Citation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000004 /* Citation.swift */; };
+		001000000005 /* Substance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000005 /* Substance.swift */; };
+		001000000006 /* Interaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000006 /* Interaction.swift */; };
+		001000000007 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000007 /* UserProfile.swift */; };
+		001000000008 /* SubstanceDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000008 /* SubstanceDatabase.swift */; };
+		001000000009 /* Substances_Alcohol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000009 /* Substances_Alcohol.swift */; };
+		001000000010 /* Substances_Cannabinoids.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000010 /* Substances_Cannabinoids.swift */; };
+		001000000011 /* Substances_Stimulants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000011 /* Substances_Stimulants.swift */; };
+		001000000012 /* Substances_Opioids.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000012 /* Substances_Opioids.swift */; };
+		001000000013 /* Substances_Benzodiazepines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000013 /* Substances_Benzodiazepines.swift */; };
+		001000000014 /* Substances_Psychedelics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000014 /* Substances_Psychedelics.swift */; };
+		001000000015 /* Substances_Other.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000015 /* Substances_Other.swift */; };
+		001000000016 /* InteractionMatrix.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000016 /* InteractionMatrix.swift */; };
+		001000000017 /* TermsGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000017 /* TermsGateView.swift */; };
+		001000000018 /* SubstanceListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000018 /* SubstanceListView.swift */; };
+		001000000019 /* SubstanceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000019 /* SubstanceDetailView.swift */; };
+		001000000020 /* InteractionCheckerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000020 /* InteractionCheckerView.swift */; };
+		001000000021 /* InteractionResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000021 /* InteractionResultView.swift */; };
+		001000000022 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000022 /* ProfileView.swift */; };
+		001000000023 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 002000000023 /* Assets.xcassets */; };
+		001000000024 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000024 /* Session.swift */; };
+		001000000025 /* SubstanceEffectData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000025 /* SubstanceEffectData.swift */; };
+		001000000026 /* EffectsCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000026 /* EffectsCalculator.swift */; };
+		001000000027 /* SessionInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000027 /* SessionInputView.swift */; };
+		001000000028 /* EffectsDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000028 /* EffectsDashboardView.swift */; };
+		001000000029 /* SubstanceDoseInputs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000029 /* SubstanceDoseInputs.swift */; };
+		001000000030 /* DoseInputViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000030 /* DoseInputViews.swift */; };
+		001000000031 /* EffectsTabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002000000031 /* EffectsTabsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		002000000001 /* PeakDayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeakDayApp.swift; sourceTree = "<group>"; };
+		002000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		002000000003 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		002000000004 /* Citation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Citation.swift; sourceTree = "<group>"; };
+		002000000005 /* Substance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substance.swift; sourceTree = "<group>"; };
+		002000000006 /* Interaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Interaction.swift; sourceTree = "<group>"; };
+		002000000007 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		002000000008 /* SubstanceDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstanceDatabase.swift; sourceTree = "<group>"; };
+		002000000009 /* Substances_Alcohol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Alcohol.swift; sourceTree = "<group>"; };
+		002000000010 /* Substances_Cannabinoids.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Cannabinoids.swift; sourceTree = "<group>"; };
+		002000000011 /* Substances_Stimulants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Stimulants.swift; sourceTree = "<group>"; };
+		002000000012 /* Substances_Opioids.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Opioids.swift; sourceTree = "<group>"; };
+		002000000013 /* Substances_Benzodiazepines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Benzodiazepines.swift; sourceTree = "<group>"; };
+		002000000014 /* Substances_Psychedelics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Psychedelics.swift; sourceTree = "<group>"; };
+		002000000015 /* Substances_Other.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substances_Other.swift; sourceTree = "<group>"; };
+		002000000016 /* InteractionMatrix.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionMatrix.swift; sourceTree = "<group>"; };
+		002000000017 /* TermsGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsGateView.swift; sourceTree = "<group>"; };
+		002000000018 /* SubstanceListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstanceListView.swift; sourceTree = "<group>"; };
+		002000000019 /* SubstanceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstanceDetailView.swift; sourceTree = "<group>"; };
+		002000000020 /* InteractionCheckerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionCheckerView.swift; sourceTree = "<group>"; };
+		002000000021 /* InteractionResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionResultView.swift; sourceTree = "<group>"; };
+		002000000022 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		002000000023 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		002000000024 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		002000000025 /* SubstanceEffectData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstanceEffectData.swift; sourceTree = "<group>"; };
+		002000000026 /* EffectsCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectsCalculator.swift; sourceTree = "<group>"; };
+		002000000027 /* SessionInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionInputView.swift; sourceTree = "<group>"; };
+		002000000028 /* EffectsDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectsDashboardView.swift; sourceTree = "<group>"; };
+		002000000029 /* SubstanceDoseInputs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstanceDoseInputs.swift; sourceTree = "<group>"; };
+		002000000030 /* DoseInputViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseInputViews.swift; sourceTree = "<group>"; };
+		002000000031 /* EffectsTabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectsTabsView.swift; sourceTree = "<group>"; };
+		003000000001 /* PeakDay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeakDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		004000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		005000000001 = {
+			isa = PBXGroup;
+			children = (
+				005000000002 /* PeakDay */,
+				005000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		005000000002 /* PeakDay */ = {
+			isa = PBXGroup;
+			children = (
+				005000000004 /* App */,
+				005000000005 /* Models */,
+				005000000006 /* Data */,
+				005000000013 /* Engine */,
+				005000000007 /* Views */,
+				005000000012 /* Resources */,
+			);
+			path = PeakDay;
+			sourceTree = "<group>";
+		};
+		005000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				003000000001 /* PeakDay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		005000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				002000000001 /* PeakDayApp.swift */,
+				002000000002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		005000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				002000000003 /* Enums.swift */,
+				002000000004 /* Citation.swift */,
+				002000000005 /* Substance.swift */,
+				002000000006 /* Interaction.swift */,
+				002000000007 /* UserProfile.swift */,
+				002000000024 /* Session.swift */,
+				002000000025 /* SubstanceEffectData.swift */,
+				002000000029 /* SubstanceDoseInputs.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		005000000006 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				002000000008 /* SubstanceDatabase.swift */,
+				002000000009 /* Substances_Alcohol.swift */,
+				002000000010 /* Substances_Cannabinoids.swift */,
+				002000000011 /* Substances_Stimulants.swift */,
+				002000000012 /* Substances_Opioids.swift */,
+				002000000013 /* Substances_Benzodiazepines.swift */,
+				002000000014 /* Substances_Psychedelics.swift */,
+				002000000015 /* Substances_Other.swift */,
+				002000000016 /* InteractionMatrix.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		005000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				005000000008 /* Legal */,
+				005000000009 /* Browse */,
+				005000000010 /* Interactions */,
+				005000000011 /* Profile */,
+				005000000014 /* Session */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		005000000008 /* Legal */ = {
+			isa = PBXGroup;
+			children = (
+				002000000017 /* TermsGateView.swift */,
+			);
+			path = Legal;
+			sourceTree = "<group>";
+		};
+		005000000009 /* Browse */ = {
+			isa = PBXGroup;
+			children = (
+				002000000018 /* SubstanceListView.swift */,
+				002000000019 /* SubstanceDetailView.swift */,
+			);
+			path = Browse;
+			sourceTree = "<group>";
+		};
+		005000000010 /* Interactions */ = {
+			isa = PBXGroup;
+			children = (
+				002000000020 /* InteractionCheckerView.swift */,
+				002000000021 /* InteractionResultView.swift */,
+			);
+			path = Interactions;
+			sourceTree = "<group>";
+		};
+		005000000011 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				002000000022 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		005000000012 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				002000000023 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		005000000013 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				002000000026 /* EffectsCalculator.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		005000000014 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				002000000027 /* SessionInputView.swift */,
+				002000000028 /* EffectsDashboardView.swift */,
+				002000000030 /* DoseInputViews.swift */,
+				002000000031 /* EffectsTabsView.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		006000000001 /* PeakDay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 007000000001 /* Build configuration list for PBXNativeTarget "PeakDay" */;
+			buildPhases = (
+				006000000002 /* Sources */,
+				004000000001 /* Frameworks */,
+				006000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PeakDay;
+			productName = PeakDay;
+			productReference = 003000000001 /* PeakDay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		008000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					006000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 007000000002 /* Build configuration list for PBXProject "PeakDay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 005000000001;
+			productRefGroup = 005000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				006000000001 /* PeakDay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		006000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001000000023 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		006000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001000000001 /* PeakDayApp.swift in Sources */,
+				001000000002 /* ContentView.swift in Sources */,
+				001000000003 /* Enums.swift in Sources */,
+				001000000004 /* Citation.swift in Sources */,
+				001000000005 /* Substance.swift in Sources */,
+				001000000006 /* Interaction.swift in Sources */,
+				001000000007 /* UserProfile.swift in Sources */,
+				001000000008 /* SubstanceDatabase.swift in Sources */,
+				001000000009 /* Substances_Alcohol.swift in Sources */,
+				001000000010 /* Substances_Cannabinoids.swift in Sources */,
+				001000000011 /* Substances_Stimulants.swift in Sources */,
+				001000000012 /* Substances_Opioids.swift in Sources */,
+				001000000013 /* Substances_Benzodiazepines.swift in Sources */,
+				001000000014 /* Substances_Psychedelics.swift in Sources */,
+				001000000015 /* Substances_Other.swift in Sources */,
+				001000000016 /* InteractionMatrix.swift in Sources */,
+				001000000017 /* TermsGateView.swift in Sources */,
+				001000000018 /* SubstanceListView.swift in Sources */,
+				001000000019 /* SubstanceDetailView.swift in Sources */,
+				001000000020 /* InteractionCheckerView.swift in Sources */,
+				001000000021 /* InteractionResultView.swift in Sources */,
+				001000000022 /* ProfileView.swift in Sources */,
+				001000000024 /* Session.swift in Sources */,
+				001000000025 /* SubstanceEffectData.swift in Sources */,
+				001000000026 /* EffectsCalculator.swift in Sources */,
+				001000000027 /* SessionInputView.swift in Sources */,
+				001000000028 /* EffectsDashboardView.swift in Sources */,
+				001000000029 /* SubstanceDoseInputs.swift in Sources */,
+				001000000030 /* DoseInputViews.swift in Sources */,
+				001000000031 /* EffectsTabsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		009000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		009000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		009000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L63Z9DK375;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PeakDay;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakday.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		009000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L63Z9DK375;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PeakDay;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakday.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		007000000001 /* Build configuration list for PBXNativeTarget "PeakDay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				009000000003 /* Debug */,
+				009000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		007000000002 /* Build configuration list for PBXProject "PeakDay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				009000000001 /* Debug */,
+				009000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 008000000001 /* Project object */;
+}

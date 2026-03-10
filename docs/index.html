@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUBST4NCE - Harm Reduction Reference App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 20px;
+            border-radius: 24px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00CED1, #0A84FF, #FF9500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .app-store-badge {
+            height: 50px;
+        }
+
+        .disclaimer-banner {
+            background: rgba(255, 59, 48, 0.15);
+            border: 1px solid rgba(255, 59, 48, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        .disclaimer-banner h3 {
+            color: #FF3B30;
+            margin-bottom: 10px;
+        }
+
+        .disclaimer-banner p {
+            color: #ccc;
+            font-size: 0.95rem;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #0A84FF;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        p, li {
+            color: #ccc;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #0A84FF;
+            position: absolute;
+            left: 0;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .feature-card .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .feature-card h4 {
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+        }
+
+        .contact-section {
+            text-align: center;
+        }
+
+        .contact-section a {
+            color: #0A84FF;
+            text-decoration: none;
+        }
+
+        .contact-section a:hover {
+            text-decoration: underline;
+        }
+
+        .emergency-banner {
+            background: linear-gradient(90deg, rgba(255, 149, 0, 0.2), rgba(255, 59, 48, 0.2));
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .emergency-banner h3 {
+            color: #FF9500;
+            margin-bottom: 10px;
+        }
+
+        .emergency-banner .hotline {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="icon.png" alt="SUBST4NCE Logo" class="logo">
+            <h1>SUBST4NCE</h1>
+            <p class="tagline">Educational Harm Reduction Reference</p>
+            <!-- Add App Store badge once published -->
+            <!-- <a href="https://apps.apple.com/app/idXXXXXXXXXX">
+                <img src="app-store-badge.svg" alt="Download on the App Store" class="app-store-badge">
+            </a> -->
+        </header>
+
+        <div class="disclaimer-banner">
+            <h3>Important Disclaimer</h3>
+            <p>SUBST4NCE is an educational reference tool only. It does NOT provide medical advice, dosing recommendations, or safety guarantees. Always consult healthcare professionals for medical decisions. This app is intended for users 18 years and older.</p>
+        </div>
+
+        <section>
+            <h2>About the App</h2>
+            <p>SUBST4NCE provides research-backed pharmacokinetic data and drug interaction information compiled from peer-reviewed sources. Our mission is to support harm reduction education with accurate, science-based information.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">📚</div>
+                    <h4>80+ Substances</h4>
+                    <p>Comprehensive database with published PK data</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h4>Interactions</h4>
+                    <p>Check combinations with risk explanations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h4>Visual Timeline</h4>
+                    <p>See pharmacokinetic curves over time</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔒</div>
+                    <h4>Privacy First</h4>
+                    <p>All data stored locally on your device</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Data Sources</h2>
+            <p>All information in SUBST4NCE is compiled from peer-reviewed research and official sources:</p>
+            <ul>
+                <li>PubMed peer-reviewed publications</li>
+                <li>FDA drug labels and safety communications</li>
+                <li>World Health Organization (WHO) publications</li>
+                <li>Established pharmacology textbooks</li>
+            </ul>
+            <p style="margin-top: 15px;">Each data point includes citations so you can verify the source yourself.</p>
+        </section>
+
+        <section>
+            <h2>Privacy Policy</h2>
+            <p>Your privacy is paramount. SUBST4NCE:</p>
+            <ul>
+                <li><strong>Does not collect</strong> any personal data</li>
+                <li><strong>Does not require</strong> account creation or sign-in</li>
+                <li><strong>Stores all data locally</strong> on your device only</li>
+                <li><strong>Does not use</strong> analytics or tracking</li>
+                <li><strong>Does not share</strong> any information with third parties</li>
+            </ul>
+            <p style="margin-top: 15px;">The app works entirely offline. Your profile data, if you choose to add it, never leaves your device.</p>
+        </section>
+
+        <section>
+            <h2>Terms of Use</h2>
+            <p>By using SUBST4NCE, you acknowledge and agree that:</p>
+            <ul>
+                <li>This app provides educational information only</li>
+                <li>This is NOT medical advice and should not be treated as such</li>
+                <li>You are 18 years of age or older</li>
+                <li>You accept full personal responsibility for your decisions</li>
+                <li>You will consult healthcare professionals for medical advice</li>
+                <li>The app does not guarantee accuracy of all information</li>
+                <li>Substance use carries inherent risks regardless of information available</li>
+            </ul>
+        </section>
+
+        <section class="contact-section">
+            <h2>Support & Contact</h2>
+            <p>Questions, feedback, or issues?</p>
+            <p style="margin-top: 15px;">
+                <a href="mailto:support@subst4nce.app">support@subst4nce.app</a>
+            </p>
+            <p style="margin-top: 10px; color: #666;">
+                We aim to respond within 48 hours.
+            </p>
+        </section>
+
+        <div class="emergency-banner">
+            <h3>Need Help?</h3>
+            <p style="color: #ccc; margin-bottom: 10px;">SAMHSA National Helpline (24/7, Free, Confidential)</p>
+            <p class="hotline">1-800-662-4357</p>
+            <p style="color: #888; margin-top: 10px; font-size: 0.9rem;">
+                In case of emergency, call 911 or your local emergency services.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SUBST4NCE. All rights reserved.</p>
+        <p style="margin-top: 10px;">
+            <a href="#privacy">Privacy Policy</a> ·
+            <a href="#terms">Terms of Use</a>
+        </p>
+    </footer>
+</body>
+</html>
